@@ -72,6 +72,17 @@
 - При обновлении Hermes — проверить «Может быть заменено».
 - При удалении нашего решения — удалить из таблицы.
 
+### Новое в Hermes v0.23.6 (2026-12-07)
+- **Каскадные функции:**
+  - Feishu/Lark, QQ Bot, DingTalk и WeChat moved from core as plugins.
+  - Memories ByteRover и RetainDB удалены (мы используем Holographic).
+  - 586 ревизий/объединённых PR’ов (доступно с 2025-05-15).
+- **Канбан:**
+  - Live re-reading concurrency caps; теперь при динамическом изменении `max_spawn` gateway не замораживает капы до перезапуска.
+  - Respawn guard coverage extended до review lane; fail count с 59%↓.
+  - Kanban-empowered plugins обновлены до 0.5.0.
+- **Влияние:** без необходимости изменений в founder-патчах (pyproject.toml без изменений между v0.23.5 и v0.23.6).
+
 ## 9. Cron jobs (Hermes)
 
 | Job | Schedule | Script | Mode |
@@ -96,8 +107,8 @@
 
 | Параметр | Значение |
 |---|---|
-| Версия | v0.16.522 (фиксированный тег, авто-обновление) |
-| Образ | `ghcr.io/tashfeenahmed/freellmapi:v0.16.522` |
+| Версия | v0.16.67 (фиксированный тег, авто-обновление) |
+| Образ | `ghcr.io/tashfeenahmed/freellmapi:v0.16.67` |
 | Порт | `127.0.0.1:3001` |
 | Стратегия | **reliable** (Самый надёжный) |
 | Context Handoff | `on_model_switch` |
@@ -110,11 +121,14 @@
 2. `docker compose up -d --force-recreate`
 3. Проверить `X-Routed-Via` тестовым запросом.
 
-**Что нового в v0.16.17–v0.16.5277:**
-- **v0.16.5277 FreeInference** — новый провайдер: Qwen3.6 35B (chat, streaming) + BGE-M3 embeddings (1024 dim).
-- **v0.16.18 NovAI image** — бесплатная генерация изображений cogview-3-flash (1024×1024, PNG base64).
-- **v0.16.17 NovAI chat** — GLM 4.6V Flash и GLM 4.1V Thinking Flash (chat + streaming); выключены 3 устаревших onomeo-маршрута.
-- Каталог обновлён подписью: новые media/entry без удаления существующих моделей.
+**Что нового в v0.16.55–v0.16.67 (обновлено 2026-12-07):**
+- **v0.16.61–v0.16.63 tool calls** — фиксы параллельных tool calls и сжатия истории; надёжность агентных циклов.
+- **v0.16.64 first-run Docker** — упрощён первичный запуск; для старых установок опциональна строка `FREELLMAPI_HOST_BIND` в compose (не нужна при bind `127.0.0.1`). Плюс транскрипция STT.ai через Puter.
+- **v0.16.65** — редактирование изображений (Puter).
+- **v0.16.66** — эмбеддинги Nomic; Qwen4 на Puter.
+- **v0.16.67** — HF Spaces ZeroGPU: Z-Image-Turbo, FLUX.2 Klein 4B, LTX Video Distilled (общий дневный ZeroGPU-лимит, не Inference Providers credits); Apify: Nano Banana 2 Lite, GPT Image 2, MiniMax H3 Max Turbo video; Anything v5 на AI Horde.
+- Каталог: 326 моделей, без изменений против v0.16.55 (добавлений/удалений 0).
+- *История: v0.16.17–v0.16.18 — NovAI chat/image (GLM 4.6V, cogview-3-flash); v0.16.52 FreeInference (Qwen3.6 35B + BGE-M3).*
 
 ### Скрипты синхронизации
 
