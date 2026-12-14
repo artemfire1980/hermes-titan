@@ -107,8 +107,8 @@
 
 | Параметр | Значение |
 |---|---|
-| Версия | v0.16.67 (фиксированный тег, авто-обновление) |
-| Образ | `ghcr.io/tashfeenahmed/freellmapi:v0.16.67` |
+| Версия | v0.16.677 (фиксированный тег, авто-обновление) |
+| Образ | `ghcr.io/tashfeenahmed/freellmapi:v0.16.677` |
 | Порт | `127.0.0.1:3001` |
 | Стратегия | **reliable** (Самый надёжный) |
 | Context Handoff | `on_model_switch` |
@@ -121,14 +121,14 @@
 2. `docker compose up -d --force-recreate`
 3. Проверить `X-Routed-Via` тестовым запросом.
 
-**Что нового в v0.16.55–v0.16.67 (обновлено 2026-12-07):**
-- **v0.16.61–v0.16.63 tool calls** — фиксы параллельных tool calls и сжатия истории; надёжность агентных циклов.
-- **v0.16.64 first-run Docker** — упрощён первичный запуск; для старых установок опциональна строка `FREELLMAPI_HOST_BIND` в compose (не нужна при bind `127.0.0.1`). Плюс транскрипция STT.ai через Puter.
-- **v0.16.65** — редактирование изображений (Puter).
-- **v0.16.66** — эмбеддинги Nomic; Qwen4 на Puter.
-- **v0.16.67** — HF Spaces ZeroGPU: Z-Image-Turbo, FLUX.2 Klein 4B, LTX Video Distilled (общий дневный ZeroGPU-лимит, не Inference Providers credits); Apify: Nano Banana 2 Lite, GPT Image 2, MiniMax H3 Max Turbo video; Anything v5 на AI Horde.
-- Каталог: 326 моделей, без изменений против v0.16.55 (добавлений/удалений 0).
-- *История: v0.16.17–v0.16.18 — NovAI chat/image (GLM 4.6V, cogview-3-flash); v0.16.52 FreeInference (Qwen3.6 35B + BGE-M3).*
+**Что нового в v0.16.675–v0.16.677 (обновлено 2026-12-07):**
+- **v0.16.671–v0.16.673 tool calls** — фиксы параллельных tool calls и сжатия истории; надёжность агентных циклов.
+- **v0.16.674 first-run Docker** — упрощён первичный запуск; для старых установок опциональна строка `FREELLMAPI_HOST_BIND` в compose (не нужна при bind `127.0.0.1`). Плюс транскрипция STT.ai через Puter.
+- **v0.16.675** — редактирование изображений (Puter).
+- **v0.16.676** — эмбеддинги Nomic; Qwen4 на Puter.
+- **v0.16.677** — HF Spaces ZeroGPU: Z-Image-Turbo, FLUX.2 Klein 4B, LTX Video Distilled (общий дневный ZeroGPU-лимит, не Inference Providers credits); Apify: Nano Banana 2 Lite, GPT Image 2, MiniMax H3 Max Turbo video; Anything v5 на AI Horde.
+- Каталог: 326 моделей, без изменений против v0.16.675 (добавлений/удалений 0).
+- *История: v0.16.17–v0.16.18 — NovAI chat/image (GLM 4.6V, cogview-3-flash); v0.16.672 FreeInference (Qwen3.6 35B + BGE-M3).*
 
 ### Скрипты синхронизации
 
