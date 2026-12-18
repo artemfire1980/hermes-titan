@@ -6,10 +6,10 @@
 - **Три уровня восстановления**: чекпоинты сессии, история проекта (git), полный бэкап.
 - **Облачные хранилища** — только при доказанной необходимости.
 
-## Ядро и стек (2026-10-19)
+## Ядро и стек (2026-12-18)
 
-- **Hermes Agent** — v0.23.6 (stable).
-- **FreeLLMAPI** — v0.16.67 (фиксированный тег, `127.0.0.1:3001`, `auto`, 1M ctx).
+- **Hermes Agent** — v1.0.7 (stable).
+- **FreeLLMAPI** — v0.16.77 (фиксированный тег, `127.0.0.1:3001`, `auto`, 1M ctx).
 - **SearXNG** — Docker, `127.0.0.1:8888` + Exa (semantic extract).
 - **Aider** — `nvidia_nim/nvidia/nemotron-3-ultra-550b-a55b`.
 - **Kanban** — board `hermes-titan`, dispatcher в gateway (60s).

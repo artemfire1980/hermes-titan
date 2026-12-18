@@ -1,5 +1,15 @@
 # История изменений
 
+## [Unreleased] - 2026-12-18
+
+### Обновлено (сессия 2026-12-18)
+- Hermes v1.0.6+221 (730a72e) → **v1.0.7** (364f6582) — git, uv sync, holographic plugin. Gateway: авто-рестарт на новом коде при idle.
+- FreeLLMAPI v0.16.75 → **v0.16.77** — ghcr.io/tashfeenahmed/freellmapi, Docker, healthy.
+- SearXNG → **latest** (ghcr pull), Docker, recreated.
+- gpt-researcher 0.17.0 — уже последняя.
+- aider 0.86.2 — уже последняя.
+- npm freellmapi CLI 0.8.7 — уже последняя.
+
 ## [Unreleased] - 2026-10-19
 
 ### Добавлено (сессия 2026-10-16 → 2026-10-19)

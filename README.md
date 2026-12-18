@@ -11,8 +11,8 @@
 
 ## Архитектура
 
-- **Ядро:** Hermes Agent `v0.23.6` (`/mnt/ai-ssd/hermes/`)
-- **Модель:** FreeLLMAPI `v0.16.677` (Docker `127.0.0.1:3001`, `auto`, 1M контекст)
+- **Ядро:** Hermes Agent `v1.0.7` (`/mnt/ai-ssd/hermes/`)
+- **Модель:** FreeLLMAPI `v0.16.77` (Docker `127.0.0.1:3001`, `auto`, 1M контекст)
 - **Aider:** `FreeLLMAPI (openai/nvidia/nemotron-3-ultra-550b-a55b)`
 - **Поиск:** SearXNG (Docker, 10 движков) + Exa (`extract_backend`, semantic extract)
 - **Telegram:** whitelist + home channel + уведомления
